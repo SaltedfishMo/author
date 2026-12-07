@@ -1,6 +1,6 @@
 {
   "name": "author-app",
-  "version": "1.2.65",
+  "version": "1.2.66",
   "private": true,
   "main": "electron/main.js",
   "scripts": {
@@ -123,6 +123,8 @@
           "!.git/**/*",
           "!data",
           "!data/**/*",
+          "!output",
+          "!output/**/*",
           "!docs",
           "!docs/**/*",
           "!electron",
