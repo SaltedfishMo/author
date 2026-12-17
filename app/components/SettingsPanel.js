@@ -61,6 +61,7 @@ import {
     parsePmpxFile,
 } from '../lib/settings-io';
 import SettingsConflictModal from './SettingsConflictModal';
+import { SheetShortcutSetting } from './SheetChrome';
 import { DEFAULT_WRITING_FONT_FAMILY, WRITING_FONT_FAMILIES } from '../lib/typography';
 
 // 分类图标映射（Lucide）
@@ -1706,7 +1707,7 @@ function PreferencesForm() {
             <div style={{ marginBottom: 28 }}>
                 <label style={{ display: 'block', fontSize: 13, fontWeight: 500, color: 'var(--text-secondary)', marginBottom: 12 }}>{t('preferences.themeLabel')}</label>
                 <div style={{ display: 'flex', gap: 16 }}>
-                    {[{ id: 'warm', label: t('preferences.themeWarm'), desc: t('preferences.themeWarmDesc') }, { id: 'modern', label: t('preferences.themeModern'), desc: t('preferences.themeModernDesc') }].map(theme => (
+                    {[{ id: 'warm', label: t('preferences.themeWarm'), desc: t('preferences.themeWarmDesc') }, { id: 'modern', label: t('preferences.themeModern'), desc: t('preferences.themeModernDesc') }, { id: 'sheet', label: t('preferences.themeSheet'), desc: t('preferences.themeSheetDesc') }].map(theme => (
                         <button
                             key={theme.id}
                             style={{
@@ -1729,6 +1730,7 @@ function PreferencesForm() {
                         </button>
                     ))}
                 </div>
+                <SheetShortcutSetting />
             </div>
 
             {/* 正文默认字体 */}
